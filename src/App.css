@@ -94,6 +94,10 @@ body {
     color: azure;
     height: 50px;
 }
+.custom-link{
+    margin-left: 10px;
+    padding-left: 5px;
+}
 
 .subMenu ul {
     display: inline-flex;
